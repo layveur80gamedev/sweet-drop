@@ -1,0 +1,5 @@
+{
+  "name": "SweetDrop.PlayModeTests",
+  "references": ["SweetDrop.Runtime"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}

@@ -1,0 +1,5 @@
+Sweet Drop — Unity 2022.3.45f1
+Copie refactorisee pour consultation, non compilee ni testee dans Unity.
+Le jeu original et la version itch.io ne sont pas modifies.
+Corrections fonctionnelles : nuages vers la gauche en espace monde, annulation de defaite, restauration et sauvegarde des volumes, validation de configuration de fusion.
+Limites : les fruits fusionnes ont toujours leur FruitController desactive ; ordre des prefabs, tags, scenes, mixer et versions des packages non verifies. Les champs publics historiques sont conserves.

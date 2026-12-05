@@ -1,0 +1,4 @@
+{
+  "name": "SweetDrop.Runtime",
+  "references": ["Unity.TextMeshPro", "Cinemachine", "Unity.ugui"]
+}
