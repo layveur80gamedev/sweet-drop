@@ -7,6 +7,11 @@ Jeu de fusion de fruits développé en C# avec Unity 2022.3.45f1.
 ## Gameplay
 Le joueur fait tomber des fruits dans un bocal. Deux fruits identiques peuvent fusionner pour former un fruit de niveau supérieur et rapporter des points. Le prochain fruit est affiché et le meilleur score est conservé localement.
 
+<p align="center">
+<img src="Media/menu.png" width="300" alt="Menu principal">
+<img src="Media/gameplay.png" width="300" alt="Partie en cours">
+</p>
+
 ## Technologies
 Unity 2D, C#, Rigidbody2D, coroutines, TextMeshPro, Cinemachine, AudioMixer, PlayerPrefs et Unity Test Framework (NUnit).
 
