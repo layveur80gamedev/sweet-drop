@@ -1,6 +1,6 @@
 # Tests automatisés — Sweet Drop
 
-Six cas de test NUnit en Play Mode, ajoutés à la version de consultation refactorisée avec assistance IA. Non exécutés à ce jour.
+Six cas de test NUnit en Play Mode, ajoutés à la version de consultation. Non exécutés à ce jour.
 
 ## Exécution (copie de travail uniquement)
 
